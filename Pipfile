@@ -11,4 +11,5 @@ ipdb = "0.13.9"
 Werkzeug = "2.3.7"
 
 [requires]
-python_full_version = "3.8.13"
+python_full_version = "3.12.3
+"
